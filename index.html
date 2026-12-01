@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of Dwight R. Albor, BS Computer Science student at Pamantasan ng Cabuyao.">
+<title>Dwight R. Albor | Personal Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #263244; background: #f3f6fb; }
+header { background: #172554; color: white; padding: 18px 20px; position: sticky; top: 0; z-index: 10; }
+.header-inner { max-width: 1000px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header h1 { font-size: 22px; margin: 0; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 5px; }
+nav a:hover, nav a:focus { background: #3156a5; outline: none; }
+main { width: min(900px, 92%); margin: 28px auto; }
+section { background: white; padding: 28px; margin-bottom: 22px; border: 1px solid #e1e7f0; border-radius: 12px; box-shadow: 0 3px 12px rgba(23,37,84,.06); }
+.home { text-align: center; padding: 38px 28px; }
+.photo-placeholder { width: 145px; height: 145px; border-radius: 50%; margin: 0 auto 16px; background: #dbeafe; border: 4px solid #172554; display: flex; align-items: center; justify-content: center; color: #172554; font-weight: bold; }
+h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 8px; }
+h3 { color: #2454a6; margin-bottom: 8px; }
+p { margin: 8px 0; }
+.info-group { margin: 22px 0; }
+li { margin: 7px 0; }
+a { color: #1d4ed8; }
+.contact-link { overflow-wrap: anywhere; }
+.motto { background: #eff6ff; padding: 14px; border-radius: 8px; margin-top: 22px; }
+.button { display: inline-block; margin-top: 12px; padding: 10px 16px; background: #1d4ed8; color: white; text-decoration: none; border-radius: 6px; }
+.button:hover { background: #172554; }
+footer { text-align: center; padding: 20px; background: #172554; color: white; }
+@media (max-width: 600px) {
+ .header-inner { justify-content: center; text-align: center; }
+ header h1 { width: 100%; }
+ nav { justify-content: center; }
+ section { padding: 20px; }
+ .home { padding: 28px 18px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>My Personal Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="home">
+    <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">Your Photo</div>
+    <h2>Hello, I'm Dwight Albor!</h2>
+    <h3>BS Computer Science Student | 1CS-A</h3>
+    <p>Hello! I'm Dwight R. Albor, a humble person who enjoys learning new things and improving myself. I am currently studying Computer Science at Pamantasan ng Cabuyao.</p>
+    <div class="motto">
+      <h3>My Motto</h3>
+      <p><strong>“Don't stop, hangat hindi ka pa masarap.”</strong></p>
+    </div>
+    <a class="button" href="#about">Get to know me</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="info-group">
+      <h3>Personal Information</h3>
+      <p><strong>Full Name:</strong> ALBOR, DWIGHT R.</p>
+      <p><strong>Age:</strong> 21 years old</p>
+      <p><strong>Birthday:</strong> November 16, 2005</p>
+      <p><strong>Address:</strong> 386 Riverside, Niugan, Cabuyao, Laguna</p>
+      <p><strong>Email:</strong> <a class="contact-link" href="mailto:dwightalbor5@gmail.com">dwightalbor5@gmail.com</a></p>
+    </div>
+    <div class="info-group">
+      <h3>Educational Background</h3>
+      <p><strong>School:</strong> Pamantasan ng Cabuyao</p>
+      <p><strong>Course:</strong> Bachelor of Science in Computer Science</p>
+      <p><strong>Section:</strong> 1CS-A</p>
+    </div>
+    <div class="info-group">
+      <h3>Hobbies and Interests</h3>
+      <ul>
+        <li>Going to the gym</li>
+        <li>Creating funny content</li>
+        <li>Exploring technology</li>
+        <li>Learning programming</li>
+      </ul>
+    </div>
+    <div class="info-group">
+      <h3>Skills and Talents</h3>
+      <ul>
+        <li>Time management</li>
+        <li>Multitasking</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>You can reach me using the contact information below.</p>
+    <p><strong>Email:</strong> <a class="contact-link" href="mailto:dwightalbor5@gmail.com">dwightalbor5@gmail.com</a></p>
+    <p><strong>Contact Number:</strong> <a href="tel:09935010037">09935010037</a></p>
+    <p><strong>Address:</strong> 386 Riverside, Niugan, Cabuyao, Laguna</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Dwight R. Albor | Personal Portfolio</p>
+</footer>
+</body>
+</html>
