@@ -18,7 +18,7 @@ nav a:hover, nav a:focus { background: #3156a5; outline: none; }
 main { width: min(900px, 92%); margin: 28px auto; }
 section { background: white; padding: 28px; margin-bottom: 22px; border: 1px solid #e1e7f0; border-radius: 12px; box-shadow: 0 3px 12px rgba(23,37,84,.06); }
 .home { text-align: center; padding: 38px 28px; }
-.photo-placeholder { width: 145px; height: 145px; border-radius: 50%; margin: 0 auto 16px; background: #dbeafe; border: 4px solid #172554; display: flex; align-items: center; justify-content: center; color: #172554; font-weight: bold; }
+.profile-photo { width: 145px; height: 145px; object-fit: cover; object-position: center 18%; border-radius: 50%; margin: 0 auto 16px; border: 4px solid #172554; display: block; }
 h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 8px; }
 h3 { color: #2454a6; margin-bottom: 8px; }
 p { margin: 8px 0; }
@@ -53,7 +53,7 @@ footer { text-align: center; padding: 20px; background: #172554; color: white; }
 
 <main>
   <section id="home" class="home">
-    <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">Your Photo</div>
+    <img class="profile-photo" src="https://avatars.githubusercontent.com/u/328327505?v=4" alt="Dwight R. Albor">
     <h2>Hello, I'm Dwight Albor!</h2>
     <h3>BS Computer Science Student | 1CS-A</h3>
     <p>Hello! I'm Dwight R. Albor, a humble person who enjoys learning new things and improving myself. I am currently studying Computer Science at Pamantasan ng Cabuyao.</p>
